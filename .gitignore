@@ -1,0 +1,5 @@
+.env
+.venv/
+backups/
+.DS_Store
+*.bkp
